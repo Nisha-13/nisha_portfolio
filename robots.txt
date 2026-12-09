@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nisha-13.github.io/nisha_portfolio/sitemap.xml

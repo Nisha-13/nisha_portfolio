@@ -1,0 +1,39 @@
+# Nisha
+
+> Junior full stack web developer and Computer Science graduate from Faisalabad, Pakistan. This is her portfolio: https://nisha-13.github.io/nisha_portfolio/
+
+She builds complete web applications: the interface, the server code (PHP, Laravel, Node.js) and the database (MySQL, MongoDB). Every project below links to a live site.
+
+## Projects
+
+- [Foodies](https://nisha-13.github.io/Food-Website/): Restaurant website. A multi-page restaurant website.
+- [FootWear](https://nisha-13.github.io/Footwear-Store-Website/): Footwear store website. A shoe store website with men's and women's collections, a sale banner with a promo code and hero slides for new arrivals.
+- [AutoLuxe](https://car-dealership-platform-ten.vercel.app/): Car dealership platform. A platform for managing, listing and selling cars.
+- [HealthPulse](https://hms.ct.ws/): Hospital management system. A hospital system for patients, doctors, appointments and daily operations.
+- [BeautyVault](https://beautyvault-cosmetics.gt.tc/): Cosmetics store. An online store for skincare and makeup.
+- [Servora](https://servora-marketplace.vercel.app/): On-demand services platform. A platform that connects customers with service providers for jobs like AC repair, detailing and home renovation.
+- [Task Management System](https://tms.wuaze.com/): Admin dashboard. A CRUD-based system for creating, tracking and managing tasks, backed by a relational database.
+- [QuizSphere](https://quiz-system.free.nf/): Quiz management system. A web-based quiz management system where users take quizzes and admins manage quiz activity.
+- [TravelPro](https://travel-agency-tour-management-system.is-best.net/): AI travel agency platform. An AI-powered travel agency platform where users explore destinations, browse tour packages and get personalized trip plans.
+- [EstateHub](https://propertyhub.site.je/): Property rental platform. A rental platform for houses, apartments, shops and offices across Faisalabad.
+
+## Experience
+
+- DS Technologies (Pvt.) Limited: Web Development Intern, 5 months (via CMIT internship program)
+- SofticEra, Institute & Software House: Web Development Intern, 5 months
+- Netlink Solutions: Web Development Intern, 4 months
+
+## Education
+
+- BS Computer Science, Government College University Faisalabad (GCUF), 2021 to 2025, CGPA 3.44 / 4.0
+
+## Skills
+
+HTML5, CSS3, JavaScript, Bootstrap, jQuery, PHP, Laravel, Node.js, Express.js, MySQL, MongoDB, responsive design
+
+## Contact
+
+- Email: nisha.webdesigner13@gmail.com
+- LinkedIn: https://www.linkedin.com/in/nisha-ghaffar-21767033b/
+- GitHub: https://github.com/Nisha-13
+- Location: Faisalabad, Punjab, Pakistan

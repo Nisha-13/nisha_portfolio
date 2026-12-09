@@ -357,7 +357,7 @@
   }
   function size() {
     W = window.innerWidth; H = window.innerHeight;
-    var k = gl ? (W < 700 ? .35 : .5) : Math.min(window.devicePixelRatio || 1, 2);
+    var k = gl ? .5 : Math.min(window.devicePixelRatio || 1, 2);
     cv.width = Math.max(2, Math.round(W * k)); cv.height = Math.max(2, Math.round(H * k));
     if (gl) gl.viewport(0, 0, cv.width, cv.height); else ctx.setTransform(k, 0, 0, k, 0, 0);
   }
@@ -388,15 +388,11 @@
     blob(cN, .16 * k2, W * (.78 + .16 * Math.cos(t * .0001 + 1)), H * (.62 + .22 * Math.sin(t * .00012 + 2)), big * .55);
     blob(cA, .08 * k2, W * (.5 + .3 * Math.sin(t * .00008 + 4)), H * (.92 + .1 * Math.cos(t * .0001)), big * .4);
   }
-  /* the background moves slowly, so 30 frames a second looks the same as 60 and halves the work on phones */
-  var lastDraw = 0;
   function loop(now) {
-    requestAnimationFrame(loop);
-    if (document.hidden || now - lastDraw < 32) return;
-    lastDraw = now;
-    mouse.x += (mouse.tx - mouse.x) * .09; mouse.y += (mouse.ty - mouse.y) * .09;
+    mouse.x += (mouse.tx - mouse.x) * .05; mouse.y += (mouse.ty - mouse.y) * .05;
     drawBg(now);
-    if (++frames % 60 === 0) readColors();
+    if (++frames % 120 === 0) readColors();
+    requestAnimationFrame(loop);
   }
   readColors();
   if (!initGL()) { var fresh = cv.cloneNode(false); cv.parentNode.replaceChild(fresh, cv); cv = fresh; ctx = cv.getContext('2d'); }
